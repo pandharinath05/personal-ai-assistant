@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Personal data and conversation logs
+logs/
+knowledge/
+user_profile.json
+*.db
+*.sqlite
+*.sqlite3
+
+# Downloaded AI models
+vosk-model-*/
+piper_windows_amd64/
+*.onnx
+*.onnx.json
+*.gguf
+
+# Temporary audio files
+*.wav
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
